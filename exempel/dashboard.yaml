@@ -1,0 +1,13 @@
+# Raw-konfiguration för ett eget dashboard med en stor elprisklocka.
+# Byt area till ditt elområde (SE1, SE2, SE3 eller SE4).
+views:
+  - title: Elpris
+    path: klocka
+    icon: mdi:lightning-bolt-circle
+    type: panel
+    cards:
+      - type: custom:elpris-klocka-card
+        area: SE3
+        moms: false
+        titel: Elpriset
+        stor: true
